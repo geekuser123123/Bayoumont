@@ -1,0 +1,8 @@
+// Brand mark — a rounded diamond badge: an azalea-pink sun over green high ground, with a winding bayou below.
+/** Logo mark SVG. `id` must be unique per page instance. */
+export function markSvg(id = 'bm', cls = 'brand__mark') {
+  return `<svg class="${cls}" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34404A"/><stop offset="1" stop-color="#23282E"/></linearGradient><clipPath id="${id}c"><path d="M21.2 3.6a4 4 0 0 1 5.6 0l17.6 17.6a4 4 0 0 1 0 5.6L26.8 44.4a4 4 0 0 1-5.6 0L3.6 26.8a4 4 0 0 1 0-5.6Z"/></clipPath></defs><path d="M21.2 3.6a4 4 0 0 1 5.6 0l17.6 17.6a4 4 0 0 1 0 5.6L26.8 44.4a4 4 0 0 1-5.6 0L3.6 26.8a4 4 0 0 1 0-5.6Z" fill="url(#${id})"/><g clip-path="url(#${id}c)"><circle cx="24" cy="17.5" r="5" fill="#F3B7C8"/><path d="M0 27c6-5.5 11-8 16-8 4.4 0 6.4 3 10.4 3 4 0 7.6-3.6 12-3.6 3.6 0 6.6 2 9.6 4.6V48H0Z" fill="#4E7A55"/><path d="M0 30c5-3 10-4.4 15-4 4.6.4 7 2.6 11.4 2.6 4.4 0 8.6-2.4 13-2.4 3 0 5.6.8 8.6 2V48H0Z" fill="#6F9A68"/><path d="M14 48c2-4 7-5.4 9.4-8.2 2.2-2.6-.4-5.6 2.6-7.8 2.2-1.6 5.4-1.6 8.4-1.4-2.4.8-4.6 1.4-5.6 2.8-1.6 2.2.8 5.6-1.8 8.6-2.4 2.8-6.4 3.6-8.2 6Z" fill="#1F6F8B"/><path d="M19.6 44.6c1.6-1.4 3.4-2.2 4.6-3.6" stroke="#BFE0EA" stroke-width="1" fill="none" stroke-linecap="round"/></g><path d="M21.2 3.6a4 4 0 0 1 5.6 0l17.6 17.6a4 4 0 0 1 0 5.6L26.8 44.4a4 4 0 0 1-5.6 0L3.6 26.8a4 4 0 0 1 0-5.6Z" fill="none" stroke="#E0789A" stroke-width="1.6"/></svg>`;
+}
+
+export const markFile = () =>
+  markSvg('g', 'mark').replace('<svg class="mark"', '<svg xmlns="http://www.w3.org/2000/svg"').replace(' aria-hidden="true" focusable="false"', '');

@@ -15,7 +15,7 @@
 export default {
   site: {
     url: 'https://bayoumont.kevin-c4h.workers.dev', // no trailing slash — confirm after first Cloudflare deploy
-    googleSiteVerification: null, // Search Console HTML-tag "content" value
+    googleSiteVerification: 'Rg_VORlw-20tY7oto8NU8zugRNtAkyGO6UQy2QNkpNs', // Search Console HTML-tag "content" value
     locale: 'en_US',
     language: 'en-US',
   },
